@@ -37,9 +37,9 @@
 
 <!-- ░░░░░░░░░░░░░░░░░  ANIMATED PROFILE BADGES (HOVER)  ░░░░░░░░░░░░░░░░░░ -->
 <p align="center">
-  <a href="https://github.com/Vikrant-pro"><img src="https://komarev.com/ghpvc/?username=Vikrant-pro&label=Profile+Views&color=58a6ff&style=for-the-badge" /></a>&nbsp;
-  <a href="https://github.com/Vikrant-pro?tab=followers"><img src="https://img.shields.io/github/followers/Vikrant-pro?label=Followers&style=for-the-badge&color=238636&logo=github" /></a>&nbsp;
-  <a href="https://github.com/Vikrant-pro?tab=repositories"><img src="https://img.shields.io/github/stars/Vikrant-pro?label=Total+Stars&style=for-the-badge&color=e3b341&logo=github" /></a>&nbsp;
+  <a href="https://github.com/vikrant-kushwaha"><img src="https://komarev.com/ghpvc/?username=vikrant-kushwaha&label=Profile+Views&color=58a6ff&style=for-the-badge" /></a>&nbsp;
+  <a href="https://github.com/vikrant-kushwaha?tab=followers"><img src="https://img.shields.io/github/followers/vikrant-kushwaha?label=Followers&style=for-the-badge&color=238636&logo=github" /></a>&nbsp;
+  <a href="https://github.com/vikrant-kushwaha?tab=repositories"><img src="https://img.shields.io/github/stars/vikrant-kushwaha?label=Total+Stars&style=for-the-badge&color=e3b341&logo=github" /></a>&nbsp;
   <a href="https://www.linkedin.com/in/vikrant-kushwaha-642805173/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin" /></a>
 </p>
 
@@ -451,7 +451,7 @@ flowchart LR
 - 🐳 Docker-compose setup for one-command local deployment
 <br>
 <p align="center">
-  <a href="https://github.com/Vikrant-pro/fraud-detection-pipeline"> <img src="https://img.shields.io/badge/Git%20Repository-ED8B00?style=flat-square&logo=github&logoColor=black"/></a>
+  <a href="https://github.com/vikrant-kushwaha/fraud-detection-pipeline"> <img src="https://img.shields.io/badge/Git%20Repository-ED8B00?style=flat-square&logo=github&logoColor=black"/></a>
 </p>
 </td>
 <td width="50%">
@@ -469,7 +469,7 @@ flowchart LR
 - ⏱️ Rate limiting (10 req/min) with MongoDB-backed conversation history
 <br>
 <p align="center">
-  <a href="https://github.com/Vikrant-pro/banking-chatbot-api"> <img src="https://img.shields.io/badge/Git%20Repository-ED8B00?style=flat-square&logo=github&logoColor=black"/></a>
+  <a href="https://github.com/vikrant-kushwaha/banking-chatbot-api"> <img src="https://img.shields.io/badge/Git%20Repository-ED8B00?style=flat-square&logo=github&logoColor=black"/></a>
 </p>
 </td>
 </tr>
@@ -592,10 +592,10 @@ timeline
 
 <!-- Stats + Streak side by side -->
 <p align="center">
-  <a href="https://github.com/Vikrant-pro">
+  <a href="https://github.com/vikrant-kushwaha">
     <img width="49%" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Vikrant&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d2ff&icon_color=e94560&text_color=c9d1d9&cache_seconds=86400" alt="GitHub Stats" />
   </a>
-  <a href="https://github.com/Vikrant-pro">
+  <a href="https://github.com/vikrant-kushwaha">
     <img width="49%" src="https://streak-stats.demolab.com/?user=Vikrant&theme=tokyonight&hide_border=true&background=0d1117&ring=00d2ff&fire=e94560&currStreakLabel=00d2ff" alt="GitHub Streak" />
   </a>
 </p>
@@ -607,10 +607,10 @@ timeline
 
 <!-- Profile Summary Cards — 5 Premium Cards -->
 <p align="center">
-  <a href="https://github.com/Vikrant-pro">
+  <a href="https://github.com/vikrant-kushwaha">
     <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Vikrant&theme=tokyonight" alt="Repos Per Language" />
   </a>
-  <a href="https://github.com/Vikrant-pro">
+  <a href="https://github.com/vikrant-kushwaha">
     <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Vikrant&theme=tokyonight" alt="Most Commit Language" />
   </a>
   <a href="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Vikrant&theme=tokyonight" alt="Stats" />
@@ -618,17 +618,17 @@ timeline
 </p>
 
 <p align="center">
-  <a href="https://github.com/Vikrant-pro">
+  <a href="https://github.com/vikrant-kushwaha">
     <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Vikrant&theme=tokyonight&utcOffset=5.5" alt="Productive Time" />
   </a>
-   <a href="https://github.com/Vikrant-pro">
+   <a href="https://github.com/vikrant-kushwaha">
     <img width="31%" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Vikrant&layout=donut-vertical&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d2ff&cache_seconds=86400" alt="Top Languages" />
   </a>
 </p>
 
 <!-- Top Languages donut -->
 <p align="center">
-  <a href="https://github.com/Vikrant-pro">
+  <a href="https://github.com/vikrant-kushwaha">
     <img width="80%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Vikrant&theme=tokyonight" alt="Profile Details" />
   </a>
 </p>
@@ -655,7 +655,7 @@ timeline
   <a href="https://www.linkedin.com/in/vikrant-kushwaha-642805173/">
     <img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>&nbsp;&nbsp;
-  <a href="https://github.com/Vikrant-pro">
+  <a href="https://github.com/vikrant-kushwaha">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>&nbsp;&nbsp;
   <a href="mailto:vikrantprasad35@gmail.com">
