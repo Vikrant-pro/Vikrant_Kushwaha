@@ -502,7 +502,6 @@ timeline
          : 84+ Microservices Architecture
          : 40M+ Records/Day Processing
          : CDC Pipelines & Fault-Tolerance
-         : Team Lead — 6 Engineers
 ```
 
 <details>
