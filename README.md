@@ -689,7 +689,6 @@ timeline
 <p align="center">
   <samp><b>「 Code that scales. Systems that endure. Impact that matters. 」</b></samp>
 </p>
-
 <p align="center">
   <samp>⭐ If you find my work interesting, consider giving it a star! ⭐</samp>
 </p>
