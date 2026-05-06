@@ -516,8 +516,6 @@ timeline
 | **Data Consolidation** | Built one-to-one/many-to-one models for enterprise collections |
 | **Batch Framework** | Engineered configurable Spring Batch for 70M+ records |
 | **Migration** | Led 100M+ legacy records migration using Apache Spark |
-| **Leadership** | Led 6 engineers for production rollout within 8 months |
-
 </details>
 
 <details>
